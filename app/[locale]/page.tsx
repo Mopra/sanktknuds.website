@@ -120,6 +120,9 @@ export default async function HomePage({ params }: Props) {
                 ? 'Nytårsfest (se hjemmeside for mere info)'
                 : "New Year's party (see website for more info)"}
             </li>
+            <li>1/1 — {locale === 'da' ? 'Lukket' : 'Closed'}</li>
+            <li>2/1 — {locale === 'da' ? 'Lukket' : 'Closed'}</li>
+            <li>3/1 — {locale === 'da' ? 'Lukket' : 'Closed'}</li>
           </ul>
         </div>
       </section>
