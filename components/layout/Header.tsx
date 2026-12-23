@@ -72,10 +72,10 @@ export async function Header() {
               {newYearLink.label}
             </a>
             <Link
-              href={links[6].href}
+              href={links[5].href}
               className="text-[0.7rem] uppercase tracking-[0.18em] text-ink/65 transition-colors hover:text-ink"
             >
-              {links[6].label}
+              {links[5].label}
             </Link>
           </nav>
 
