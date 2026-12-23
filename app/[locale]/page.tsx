@@ -114,7 +114,7 @@ export default async function HomePage({ params }: Props) {
             <li>28/12 — 11.30-21.00</li>
             <li>29/12 — 11.30-21.00</li>
             <li>30/12 — 11.30-15.00</li>
-            <li>
+            <li className="whitespace-nowrap sm:col-span-2">
               31/12 —{' '}
               {locale === 'da'
                 ? 'Nytårsfest (se hjemmeside for mere info)'
