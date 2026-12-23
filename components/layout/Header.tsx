@@ -16,7 +16,6 @@ export async function Header() {
     { href: routes.wine, label: t('wine') },
     { href: routes.cocktails, label: t('cocktails') },
     { href: routes.drinks, label: t('drinks') },
-    { href: routes.christmasLunch, label: t('christmasLunch') },
     { href: routes.visit, label: t('visit') },
   ] as const;
 
@@ -57,7 +56,7 @@ export async function Header() {
             >
               {brunchLink.label}
             </a>
-            {links.slice(2, 6).map((link) => (
+            {links.slice(2, 5).map((link) => (
               <Link
                 key={link.href}
                 href={link.href}
@@ -73,10 +72,10 @@ export async function Header() {
               {newYearLink.label}
             </a>
             <Link
-              href={links[6].href}
+              href={links[5].href}
               className="text-[0.7rem] uppercase tracking-[0.18em] text-ink/65 transition-colors hover:text-ink"
             >
-              {links[6].label}
+              {links[5].label}
             </Link>
           </nav>
 
@@ -95,9 +94,9 @@ export async function Header() {
                 { kind: 'route', ...links[0] },
                 { kind: 'route', ...links[1] },
                 { kind: 'plain', ...brunchLink },
-                ...links.slice(2, 6).map((link) => ({ kind: 'route' as const, ...link })),
+                ...links.slice(2, 5).map((link) => ({ kind: 'route' as const, ...link })),
                 { kind: 'plain', ...newYearLink },
-                { kind: 'route', ...links[6] },
+                { kind: 'route', ...links[5] },
               ]}
               locale={locale}
             />
