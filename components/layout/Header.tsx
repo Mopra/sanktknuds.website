@@ -16,7 +16,6 @@ export async function Header() {
     { href: routes.wine, label: t('wine') },
     { href: routes.cocktails, label: t('cocktails') },
     { href: routes.drinks, label: t('drinks') },
-    { href: routes.christmasLunch, label: t('christmasLunch') },
     { href: routes.visit, label: t('visit') },
   ] as const;
 
