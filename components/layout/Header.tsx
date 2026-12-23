@@ -56,7 +56,7 @@ export async function Header() {
             >
               {brunchLink.label}
             </a>
-            {links.slice(2, 6).map((link) => (
+            {links.slice(2, 5).map((link) => (
               <Link
                 key={link.href}
                 href={link.href}
