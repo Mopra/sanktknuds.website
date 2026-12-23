@@ -94,9 +94,9 @@ export async function Header() {
                 { kind: 'route', ...links[0] },
                 { kind: 'route', ...links[1] },
                 { kind: 'plain', ...brunchLink },
-                ...links.slice(2, 6).map((link) => ({ kind: 'route' as const, ...link })),
+                ...links.slice(2, 5).map((link) => ({ kind: 'route' as const, ...link })),
                 { kind: 'plain', ...newYearLink },
-                { kind: 'route', ...links[6] },
+                { kind: 'route', ...links[5] },
               ]}
               locale={locale}
             />
