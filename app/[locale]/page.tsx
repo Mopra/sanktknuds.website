@@ -99,6 +99,31 @@ export default async function HomePage({ params }: Props) {
         <HeroSlider slides={heroSlides} className="mt-12 md:mt-16" />
       </section>
 
+      {/* Seasonal banner: opening hours for Christmas / New Year */}
+      <section className="border-t border-ink/10 bg-ember-glow/10">
+        <div className="mx-auto max-w-6xl px-6 py-14 md:px-10 md:py-16 lg:px-16">
+          <p className="text-xs uppercase tracking-[0.3em] text-ember">
+            {locale === 'da' ? 'Åbningstider jul/nytår 2026' : 'Christmas/New Year opening hours 2026'}
+          </p>
+          <ul className="mt-6 grid max-w-2xl grid-cols-1 gap-x-10 gap-y-2 text-ink-soft sm:grid-cols-2">
+            <li>23/12 — 11.30-20.00</li>
+            <li>24/12 — {locale === 'da' ? 'Lukket' : 'Closed'}</li>
+            <li>25/12 — {locale === 'da' ? 'Lukket' : 'Closed'}</li>
+            <li>26/12 — {locale === 'da' ? 'Lukket' : 'Closed'}</li>
+            <li>27/12 — 10.00-14.00 {locale === 'da' ? 'Brunch' : 'Brunch'}</li>
+            <li>28/12 — 11.30-21.00</li>
+            <li>29/12 — 11.30-21.00</li>
+            <li>30/12 — 11.30-15.00</li>
+            <li>
+              31/12 —{' '}
+              {locale === 'da'
+                ? 'Nytårsfest (se hjemmeside for mere info)'
+                : "New Year's party (see website for more info)"}
+            </li>
+          </ul>
+        </div>
+      </section>
+
       {/* Seasonal banner: points at the Christmas lunch page */}
       <section className="border-t border-ink/10 bg-ink text-bone">
         <div className="mx-auto flex max-w-6xl flex-col items-start gap-6 px-6 py-14 md:flex-row md:items-center md:justify-between md:px-10 md:py-16 lg:px-16">
